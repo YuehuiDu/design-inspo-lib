@@ -81,13 +81,13 @@ what a brief gets matched against.
 ## Install
 
 ```
-/plugin marketplace add YOUR_GITHUB_USERNAME/design-inspo-lib
+/plugin marketplace add YuehuiDu/design-inspo-lib
 ```
 
 Or clone and symlink:
 
 ```bash
-git clone https://github.com/YOUR_GITHUB_USERNAME/design-inspo-lib
+git clone https://github.com/YuehuiDu/design-inspo-lib
 ln -s "$PWD/design-inspo-lib/skills/design-inspo-lib" ~/.claude/skills/design-inspo-lib
 ln -s "$PWD/design-inspo-lib/commands/design-inspo-lib.md" ~/.claude/commands/design-inspo-lib.md
 ```
