@@ -1,0 +1,17 @@
+{
+  "name": "design-inspo-lib",
+  "owner": {
+    "name": "Yuehui Du"
+  },
+  "metadata": {
+    "description": "A personal library of visual and creative repos, with a recall layer."
+  },
+  "plugins": [
+    {
+      "name": "design-inspo-lib",
+      "source": "./",
+      "description": "Save a GitHub link as a rich index card, then describe what you're building and get ranked recommendations from what you've collected.",
+      "category": "design"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+# Your library lives at ~/.claude/visual-library and is versioned separately.
+# Nothing personal belongs in this repo.
+library/
+cards/
+
+.DS_Store
+node_modules/
+*.log
+.env

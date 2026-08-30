@@ -1,0 +1,18 @@
+{
+  "name": "design-inspo-lib",
+  "description": "A personal library of visual and creative repos. Save a GitHub link as a rich index card, then describe what you're building and get ranked recommendations from what you've collected.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Yuehui Du"
+  },
+  "homepage": "https://github.com/YOUR_GITHUB_USERNAME/design-inspo-lib",
+  "keywords": [
+    "design",
+    "inspiration",
+    "creative-coding",
+    "three.js",
+    "animation",
+    "reference-library"
+  ],
+  "license": "MIT"
+}
