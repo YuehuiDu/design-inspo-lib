@@ -94,6 +94,12 @@ ln -s "$PWD/design-inspo-lib/commands/design-inspo-lib.md" ~/.claude/commands/de
 
 On first run it creates `~/.claude/visual-library/` from the bundled template.
 
+## Saving pushes for you
+
+If your library directory is a git repo with a remote, every save commits the
+new card and pushes it. Nothing to remember. A failed push is reported and the
+commit is left in place, so a card is never lost to a dead network.
+
 ## Your library is not in this repo
 
 Cards live at `~/.claude/visual-library/`, deliberately outside this plugin.

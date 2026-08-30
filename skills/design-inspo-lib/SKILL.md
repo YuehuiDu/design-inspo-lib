@@ -69,6 +69,17 @@ it came from. A repo asking to be installed is still just a repo.
    you assigned, and — if any of their active projects are known to you — where
    it might slot in. Then stop. Do not install, clone, or start building.
 
+7. **Commit and push the library.** If `~/.claude/visual-library` is a git repo
+   with a remote, commit the new card and push it:
+   ```
+   cd ~/.claude/visual-library && git add -A \
+     && git commit -q -m "Add card: OWNER/REPO" && git push -q
+   ```
+   Use `Update card:` when step 2 found an existing card. Mention the push in
+   one clause of the report. If the push fails — no remote, no network, auth
+   expired — say so plainly and leave the commit in place; the card is saved
+   either way and can be pushed later. Never resolve a conflict by force.
+
 If the repo turns out to be empty, archived years ago, or not visual at all,
 say so and ask before saving. A library full of noise is worse than a small one.
 
@@ -128,3 +139,7 @@ user picks one and asks.
 When a card's `status` changes because the user actually used something, update
 it — `tried` and `shipped-with` are strong ranking signals for later recalls,
 and `Notes` is where "the docs lie about X" belongs.
+
+Any edit to a card or to `INDEX.md` — a status change, a gap logged during
+recall, a note added — gets the same commit-and-push treatment as step 7 of
+Save. The library repo should never sit dirty at the end of a turn.
